@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-settings-rules/README.md
+/:
+  en: 63e2dfa256e77751
+  zh: c5a2e313332176bd
+/firefly0621-dsh-client-ui-settings-rules:
+  en: 0b925771fd2fbd2a
+  zh: 92105c0e024aecbb
+/firefly0621-dsh-client-ui-settings-rules/summary:
+  en: c97242d27b58e61c
+  zh: b519291cf1fad093
+/firefly0621-dsh-client-ui-settings-rules/table-of-contents:
+  en: 1d8194c8028b4d4e
+  zh: 6a05b62030907894
+/firefly0621-dsh-client-ui-settings-rules/known-limitations-and-deferred-work:
+  en: 9245140e91026675
+  zh: cfbf774295b26a3c
+/firefly0621-dsh-client-ui-settings-rules/known-limitations-and-deferred-work/dev-note:
+  en: 10db7d07a001309f
+  zh: 42792d5caf65bff1
