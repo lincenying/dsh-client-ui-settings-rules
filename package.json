@@ -1,7 +1,7 @@
 {
-  "name": "@lincenying/dsh-client-ui-settings-rules",
+  "name": "@lincy/dsh-client-ui-settings-rules",
   "description": "Project rules Settings section for .dsh/rules .mdc files",
-  "version": "0.1.0-rc.16",
+  "version": "0.1.0-rc.17",
   "publishConfig": {
     "access": "public"
   },
@@ -27,7 +27,7 @@
   "dsh": {
     "client": {
       "inject": [
-        "@lincenying/dsh-always-apply",
+        "@lincy/dsh-always-apply",
         "@deepseek-ai/dsh-api-remotes",
         "@deepseek-ai/dsh-client-ui-settings",
         "@deepseek-ai/dsh-client-locale"
@@ -55,7 +55,7 @@
     "@testing-library/react": "^16.3.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "@lincenying/dsh-always-apply": "^0.1.0-rc.30",
+    "@lincy/dsh-always-apply": "^0.1.0-rc.30",
     "@deepseek-ai/dsh-client-ui-renderer": "0.3.0-rc.5"
   },
   "files": [

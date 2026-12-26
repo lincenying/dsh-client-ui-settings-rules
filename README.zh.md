@@ -3,7 +3,7 @@ description: "Web 设置区块，用于编辑 host 规则引擎从 .dsh/rules/*.
 kind: "package-reference"
 ---
 
-# @lincenying/dsh-client-ui-settings-rules
+# @lincy/dsh-client-ui-settings-rules
 
 [English](README.md) | 中文
 
@@ -19,9 +19,9 @@ Web 设置区块：编辑 host 规则引擎从 `.dsh/rules/*.mdc` 加载的项�
 - [已知限制与延后工作](#known-limitations-and-deferred-work)
 - [开发备注](#dev-note)
 
-Web 设置页：管理 `.dsh/rules/*.mdc` 项目规则。由 `@lincenying/dsh-always-apply` 的 overlay patch 挂载（Cordis id `ui-settings-rules`），不在默认 `web-app` 中。
+Web 设置页：管理 `.dsh/rules/*.mdc` 项目规则。由 `@lincy/dsh-always-apply` 的 overlay patch 挂载（Cordis id `ui-settings-rules`），不在默认 `web-app` 中。
 
-安装 `@lincenying/dsh-always-apply` 即可（本包是其依赖），一次安装同时带上 host 规则引擎与设置「规则」页。
+安装 `@lincy/dsh-always-apply` 即可（本包是其依赖），一次安装同时带上 host 规则引擎与设置「规则」页。
 
 <a id="version-compatibility"></a>
 ## 版本兼容性

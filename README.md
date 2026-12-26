@@ -3,7 +3,7 @@ description: "Web Settings section for editing the project rules that the host r
 kind: "package-reference"
 ---
 
-# @lincenying/dsh-client-ui-settings-rules
+# @lincy/dsh-client-ui-settings-rules
 
 English | [中文](README.zh.md)
 
@@ -18,9 +18,9 @@ Web Settings section for editing the project rules that the host rules engine lo
 - [Known Limitations and Deferred Work](#known-limitations-and-deferred-work)
 - [Dev Note](#dev-note)
 
-Web Settings section for Cursor-aligned project rules under `.dsh/rules/*.mdc`. Mounted by the `@lincenying/dsh-always-apply` overlay patch (Cordis id `ui-settings-rules`), not by default `web-app`.
+Web Settings section for Cursor-aligned project rules under `.dsh/rules/*.mdc`. Mounted by the `@lincy/dsh-always-apply` overlay patch (Cordis id `ui-settings-rules`), not by default `web-app`.
 
-Install `@lincenying/dsh-always-apply` (this package is a dependency of that host plugin) so one add brings both the host rules engine and Settings「规则」.
+Install `@lincy/dsh-always-apply` (this package is a dependency of that host plugin) so one add brings both the host rules engine and Settings「规则」.
 
 ## Version compatibility
 

@@ -1,8 +1,8 @@
 /**
  * Keep Settings apply-mode controls in sync with `.mdc` frontmatter text.
- * @module @lincenying/dsh-client-ui-settings-rules
+ * @module @lincy/dsh-client-ui-settings-rules
  */
-import type { RuleApplyType, RuleDetail, RuleSettingsApplyType } from '@lincenying/dsh-always-apply/types';
+import type { RuleApplyType, RuleDetail, RuleSettingsApplyType } from '@lincy/dsh-always-apply/types';
 /** Apply modes offered in the Settings editor. */
 export declare const APPLY_TYPES: readonly RuleSettingsApplyType[];
 /**

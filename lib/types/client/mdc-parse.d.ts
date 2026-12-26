@@ -1,9 +1,9 @@
 /**
  * Browser-safe `.mdc` frontmatter parse/serialize for the Settings editor.
- * Mirrors `@lincenying/dsh-always-apply/src/parse.ts` without the `yaml` npm
+ * Mirrors `@lincy/dsh-always-apply/src/parse.ts` without the `yaml` npm
  * dependency, which would leak `require("process")` into the client bundle.
  */
-import type { ParsedMdcDocument, RuleApplyType, RuleFrontmatterInput, RuleWriteDocument } from '@lincenying/dsh-always-apply/types';
+import type { ParsedMdcDocument, RuleApplyType, RuleFrontmatterInput, RuleWriteDocument } from '@lincy/dsh-always-apply/types';
 /**
  * Classify a rule from normalized frontmatter fields.
  * @param input - normalized frontmatter fields.

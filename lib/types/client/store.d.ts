@@ -1,9 +1,9 @@
 /**
  * Snapshot store for the Settings Rules page over `remote.projectRules`.
- * @module @lincenying/dsh-client-ui-settings-rules
+ * @module @lincy/dsh-client-ui-settings-rules
  */
 import { type SnapshotStore } from '@deepseek-ai/dsh-client-store';
-import type { RuleDetail, RuleListItem, RuleWriteInput } from '@lincenying/dsh-always-apply/types';
+import type { RuleDetail, RuleListItem, RuleWriteInput } from '@lincy/dsh-always-apply/types';
 /** Default new-rule template: full `.mdc` document (frontmatter + body), Cursor-style. */
 export declare const NEW_RULE_TEMPLATE = "---\nalwaysApply: true\n---\n\n";
 /** Editor draft: filename + complete `.mdc` text (frontmatter included). */
