@@ -1,6 +1,6 @@
 /**
  * Snapshot store for the Settings Rules page over `remote.projectRules`.
- * @module @firefly0621/dsh-client-ui-settings-rules
+ * @module @lincenying/dsh-client-ui-settings-rules
  */
 import { type SnapshotStore } from '@deepseek-ai/dsh-client-store';
 import type { RuleDetail, RuleListItem, RuleWriteInput } from '@lincenying/dsh-always-apply/types';

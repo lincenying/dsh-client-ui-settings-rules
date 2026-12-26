@@ -1,6 +1,6 @@
 /**
  * Keep Settings apply-mode controls in sync with `.mdc` frontmatter text.
- * @module @firefly0621/dsh-client-ui-settings-rules
+ * @module @lincenying/dsh-client-ui-settings-rules
  */
 import type { RuleApplyType, RuleDetail, RuleSettingsApplyType } from '@lincenying/dsh-always-apply/types';
 /** Apply modes offered in the Settings editor. */
