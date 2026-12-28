@@ -1,7 +1,7 @@
 {
   "name": "@lincy/dsh-client-ui-settings-rules",
   "description": "Project rules Settings section for .dsh/rules .mdc files",
-  "version": "0.1.0-rc.18",
+  "version": "0.1.0-rc.19",
   "publishConfig": {
     "access": "public"
   },
